@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --font: "Raleway", sans-serif;
+    --color-text-1: #1E1E1E;
+    --color-text-2: #777777;
+
+    --color-1: #FF589E;
+    --color-2: #8261EE;
+
+    --color-bg-1:#f2f2fe;
+}
+body{
+    font-family: var(--font);
+    color: var(--color-text-1);
+}
+a{
+    display: inline-block;
+    text-decoration: none;
+    color: var(--color-text-1);
+}
+a:hover{
+    text-decoration: none;
+    color: var(--color-1);
+}
+*::selection{
+    background-color: var(--color-1);
+    color: white;
+}
+ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.box-head{
+    text-align: center;
+
+}
+.box-head .inner-title{
+    font-size: 28px;
+    font-weight: 600;
+    margin: 0;
+}
+.box-head .inner-desc{
+    font-size: 17px;
+    color: var(--color-text-2);
+    max-width: 540px;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+
+@media (max-width: 991.98px) {
+    .box-head .inner-desc{
+        max-width: 100%;
+    }
+}
+@media (max-width: 767.98px) {
+    .box-head .inner-title{
+        font-size: 24px;
+    }
+    .box-head .inner-desc{
+        margin-top: 25px;
+        font-size: 16px;
+    }
+}
+@media (max-width: 576.98px) {
+    .box-head .inner-title{
+        font-size: 20px;
+    }
+    .box-head .inner-desc{
+        margin-top: 20px;
+        font-size: 14px;
+    }
+}
